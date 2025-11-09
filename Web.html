@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>kajipang.studio - Minecraft Addon Hub</title>
+  <style>
+    :root {
+      --main-bg: #ffffff;
+      --accent-bg: #E0FFFF;
+      --card-bg: #ffffff;
+      --accent: #1E90FF;
+      --text: #222;
+      --shadow: rgba(0, 0, 0, 0.06);
+    }
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: 'Segoe UI', sans-serif;
+    }
+    body {
+      background-color: var(--main-bg);
+      color: var(--text);
+    }
+
+    /* HEADER */
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 18px 40px;
+      background-color: var(--accent-bg);
+      box-shadow: 0 2px 8px var(--shadow);
+      position: sticky;
+      top: 0;
+      z-index: 10;
+    }
+    .logo {
+      font-size: 1.5rem;
+      font-weight: 700;
+      color: var(--accent);
+    }
+    nav a {
+      text-decoration: none;
+      margin-left: 20px;
+      color: var(--text);
+      font-weight: 500;
+      transition: color 0.2s;
+    }
+    nav a:hover {
+      color: var(--accent);
+    }
+
+    /* HERO SECTION */
+    .hero {
+      text-align: center;
+      padding: 60px 20px;
+      background-color: var(--accent-bg);
+    }
+    .hero img {
+      width: 160px;
+      height: 160px;
+      object-fit: cover;
+      border-radius: 50%;
+      box-shadow: 0 4px 12px var(--shadow);
+      margin-bottom: 20px;
+    }
+    .hero h1 {
+      font-size: 2rem;
+      color: var(--text);
+      margin-bottom: 8px;
+    }
+    .hero p {
+      color: #444;
+      max-width: 600px;
+      margin: 0 auto;
+      line-height: 1.5;
+    }
+
+    /* ADDON SECTION */
+    .addon-section {
+      max-width: 1000px;
+      margin: 60px auto;
+      padding: 0 20px;
+    }
+    .addon-section h2 {
+      text-align: center;
+      margin-bottom: 30px;
+      color: var(--accent);
+    }
+    .addon-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 20px;
+    }
+    .addon-card {
+      background: var(--card-bg);
+      border-radius: 12px;
+      box-shadow: 0 4px 14px var(--shadow);
+      padding: 16px;
+      transition: transform 0.2s ease;
+    }
+    .addon-card:hover {
+      transform: translateY(-5px);
+    }
+    .addon-thumb {
+      width: 100%;
+      height: 180px;
+      border-radius: 8px;
+      background-size: cover;
+      background-position: center;
+      margin-bottom: 12px;
+    }
+    .addon-card h3 {
+      margin-bottom: 6px;
+      color: var(--accent);
+    }
+    .addon-card p {
+      font-size: 0.9rem;
+      color: #555;
+      margin-bottom: 14px;
+    }
+    .download-btn {
+      display: inline-block;
+      background: var(--accent);
+      color: #fff;
+      text-decoration: none;
+      padding: 10px 14px;
+      border-radius: 8px;
+      font-weight: 600;
+      transition: background 0.2s ease;
+    }
+    .download-btn:hover {
+      background: #187bcd;
+    }
+
+    /* FOOTER */
+    footer {
+      text-align: center;
+      padding: 30px 0;
+      background: var(--accent-bg);
+      color: #333;
+      font-size: 0.9rem;
+      margin-top: 60px;
+      box-shadow: 0 -2px 6px var(--shadow);
+    }
+  </style>
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header>
+    <div class="logo">kajipang.studio</div>
+    <nav>
+      <a href="#addons">Addons</a>
+      <a href="#">YouTube</a>
+      <a href="#">Discord</a>
+      <a href="#">Instagram</a>
+    </nav>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero">
+    <img src="profile.jpg" alt="kajipang.studio logo">
+    <h1>Minecraft Addons by kajipang.studio</h1>
+    <p>Tempat berbagi addon Minecraft buatan sendiri — review, showcase, dan link download lengkap.</p>
+  </section>
+
+  <!-- ADDONS -->
+  <section id="addons" class="addon-section">
+    <h2>Daftar Addon</h2>
+    <div class="addon-grid">
+
+      <div class="addon-card">
+        <div class="addon-thumb" style="background-image:url('images/addon1.jpg');"></div>
+        <h3>Addon 1</h3>
+        <p>Deskripsi singkat addon pertama kamu. Misalnya: menambahkan hewan baru atau item unik.</p>
+        <a href="#" class="download-btn">Download Addon 1</a>
+      </div>
+
+      <div class="addon-card">
+        <div class="addon-thumb" style="background-image:url('images/addon2.jpg');"></div>
+        <h3>Addon 2</h3>
+        <p>Deskripsi singkat addon kedua kamu. Kamu bisa ganti gambar & teks sesuka hati.</p>
+        <a href="#" class="download-btn">Download Addon 2</a>
+      </div>
+
+      <div class="addon-card">
+        <div class="addon-thumb" style="background-image:url('images/addon3.jpg');"></div>
+        <h3>Addon 3</h3>
+        <p>Deskripsi addon ketiga. Bisa berisi mob baru, senjata, atau fitur keren lainnya.</p>
+        <a href="#" class="download-btn">Download Addon 3</a>
+      </div>
+
+      <div class="addon-card">
+        <div class="addon-thumb" style="background-image:url('images/addon4.jpg');"></div>
+        <h3>Addon 4</h3>
+        <p>Deskripsi singkat addon keempat. Ganti link download nanti ke file aslimu.</p>
+        <a href="#" class="download-btn">Download Addon 4</a>
+      </div>
+
+      <div class="addon-card">
+        <div class="addon-thumb" style="background-image:url('images/addon5.jpg');"></div>
+        <h3>Addon 5</h3>
+        <p>Deskripsi singkat addon kelima. Tambahkan gambar dari folder <code>images/</code>.</p>
+        <a href="#" class="download-btn">Download Addon 5</a>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    © 2025 kajipang.studio — Minecraft Addons & Creations
+  </footer>
+
+</body>
+</html>
